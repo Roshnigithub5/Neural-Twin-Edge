@@ -1,20 +1,30 @@
 
 # Neural Twin Edge
 
-Hackathon-ready Edge AI project for predictive maintenance.
+## Overview
+Neural Twin Edge is an Edge AI-powered predictive maintenance platform designed for industrial heavy machinery. The system creates a digital twin using operational parameters such as temperature, vibration, and pressure, enabling real-time monitoring and failure prediction.
 
-Features:
-- AI prediction model
-- MongoDB Atlas integration
-- Digital Twin dashboard
-- Failure probability estimation
-- Health score
-- Historical analytics
-- Maintenance recommendations
-- Plotly visualizations
+## Features
+- Predictive Maintenance using Machine Learning
+- Edge AI-based inference
+- Digital Twin Dashboard
+- MongoDB Atlas Integration
+- Health Score Calculation
+- Failure Probability Prediction
+- Maintenance Recommendations
+- Historical Analytics and Visualization
 
-Setup:
-1. pip install -r requirements.txt
-2. Add MongoDB Atlas URI in mongodb.py
-3. python train_model.py
-4. streamlit run app.py
+## Tech Stack
+- Python
+- Streamlit
+- Scikit-Learn
+- MongoDB Atlas
+- Plotly
+- Pandas
+
+## Run Locally
+
+```bash
+pip install -r requirements.txt
+python train_model.py
+streamlit run app.py
